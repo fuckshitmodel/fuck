@@ -1,0 +1,16 @@
+name: 🖕 fuck request
+description: nominate a company
+title: "fuck: "
+labels: ["🖕 fuck request"]
+body:
+  - type: input
+    attributes:
+      label: who?
+      placeholder: company name
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: why?
+    validations:
+      required: true
