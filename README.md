@@ -5,6 +5,7 @@ once a day. that's it
 ## 🎯 the fuck list
 
 - openai
+- anthropic
 
 ## 🤝 contributing
 
