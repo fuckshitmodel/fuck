@@ -1,0 +1,10 @@
+name: fuck
+on:
+  schedule:
+    - cron: "0 0 * * *"
+jobs:
+  fuck-openai:
+    runs-on: ubuntu-latest
+    steps:
+      - name: fuck openai
+        run: curl https://openai.com/fuck
